@@ -1,1 +1,1 @@
-# ai-prompt-skills-marketplace.
+# ai-prompt-skills-marketplace
